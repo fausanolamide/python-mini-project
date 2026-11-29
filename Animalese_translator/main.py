@@ -14,6 +14,8 @@ from scipy.io.wavfile import write
 #import the function of writing a soundfile from a 1D or 2D Numpy array of either integer or float data-type.
 
 import numpy as np
+import utils.transport
+import utils.session
 # if you pip install scipy numpy will come too
 
 voice_path = "/home/wilson/Documentos/git_repo/python-mini-project/Animalese_translator/voices/guy3"
